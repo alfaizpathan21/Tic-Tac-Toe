@@ -3,9 +3,7 @@
 A modern, browser-based implementation of the classic Tic Tac Toe game built with clean UI and efficient game logic.
 This project demonstrates strong fundamentals of DOM manipulation, event handling, and game state management using JavaScript.
 
-🚀 Live Demo
-
-(Add your deployed link here if available)
+ 
 
 🎯 Key Highlights
 
